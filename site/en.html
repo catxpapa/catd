@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Dimension (喵次元) — See the World Through Cat Eyes</title>
+  <meta name="description" content="Cat Dimension is an open-source, AI-assisted fairy-tale book. Through a cat's eyes, see the human world anew." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="setup-banner" class="setup-banner" hidden>
+    Local preview · Add your GitHub repo and Skill links in <code>site/config.js</code> to connect live content.
+  </div>
+
+  <!-- Merged Header + Hero -->
+  <div class="masthead">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <span>Cat Dimension</span>
+          <span class="brand-sub">喵次元</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#bookshelf">Bookshelf</a>
+          <a href="#setting">Lore</a>
+          <a href="#toolbox">Toolbox</a>
+          <a href="#cooperation">Collaborate</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-switch" href="./index.html" title="切换到中文版">中文</a>
+          <a data-gh-link="repo" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div>
+            <span class="kicker">Open-Source AI Fairy-Tale Book</span>
+            <h1 class="hero-title">See the World Through Cat Eyes</h1>
+            <p class="hero-lead">
+              <strong>Through a cat's eyes, see the human world anew.</strong>
+              An open-source storybook anyone can continue with AI—bedtime fables for kids, and quiet reflections for grown-ups.
+            </p>
+            <div class="hero-actions">
+              <button id="hero-read-pilot" class="btn btn-amber" type="button">Read Pilot Chapter</button>
+              <a href="#toolbox" class="btn btn-dark">Open AI Toolbox</a>
+            </div>
+          </div>
+
+          <figure class="hero-visual">
+            <img src="./img/cover.png" alt="Cat Dimension cover: a black cat on a sunlit rooftop gazing at a starry cosmic cat-eye sky" />
+          </figure>
+        </div>
+
+        <div class="manifesto" aria-label="Highlights">
+          <div>
+            <span class="manifesto-num">01</span>
+            <h3>Cat-Eye Lens &amp; Dual Reading</h3>
+            <p>Warm fairy tales for kids, paired with thoughtful endnotes for adults.</p>
+          </div>
+          <div>
+            <span class="manifesto-num">02</span>
+            <h3>Total Character Freedom</h3>
+            <p>Star your own pet and child with a light five-beat storytelling flow.</p>
+          </div>
+          <div>
+            <span class="manifesto-num">03</span>
+            <h3>Write in Your Own Language</h3>
+            <p>Create in any language; curated editions get illustrated, published, and profit-shared.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <!-- 1. Bookshelf -->
+    <section id="bookshelf" class="band band-linen">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">Bookshelf</span>
+            <h2 class="section-title">Bookshelf</h2>
+          </div>
+          <a class="text-link" data-gh-link="chapters" target="_blank" rel="noopener">All Chapters</a>
+        </div>
+
+        <div class="shelf-columns">
+          <div>
+            <div class="shelf-heading">
+              <h3>Mainline</h3>
+              <span>Pilot &amp; planned arcs</span>
+            </div>
+            <ul id="mainline-list" class="story-list"></ul>
+          </div>
+
+          <div>
+            <div class="shelf-heading">
+              <h3>Wander</h3>
+              <span>Community ideas &amp; open seats</span>
+            </div>
+            <ul id="wander-list" class="story-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Lore & Cat Elders -->
+    <section id="setting" class="band">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">World &amp; Cat Elders</span>
+            <h2 class="section-title">World &amp; Cat Elders</h2>
+          </div>
+          <a class="text-link" href="#toolbox">Explore Skills &amp; Toolbox</a>
+        </div>
+
+        <div class="setting-brief">
+          <p>
+            Cat Dimension lives in everyday seams—star your own pet and child freely. In cat lore, seven honorary <strong>Cat Elders</strong> (a title of mastery, not age—one is even a kitten!) appear in whispers or visits, and each doubles as a specialized AI Skill for Q&amp;A and storytelling.
+          </p>
+          <div class="inline-links">
+            <a class="text-link" data-gh-link="worldview" target="_blank" rel="noopener">Worldview Details</a>
+            <a class="text-link" data-gh-link="characters" target="_blank" rel="noopener">Characters Details</a>
+            <a class="text-link" data-gh-link="styleGuide" target="_blank" rel="noopener">Style Guide</a>
+          </div>
+        </div>
+
+        <div class="art-placeholder art-wide" role="img" aria-label="Shared landmarks placeholder">
+          <span class="art-tag">Shared Landmarks</span>
+          <p class="art-caption">Slow-Clock Rooftop · Cardboard Library · Afternoon Windowsill</p>
+        </div>
+
+        <div class="cast-strip">
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 01 · Science</span>
+              <p class="art-caption">Cream tabby, lensless glasses</p>
+            </div>
+            <h4>Rumble · Science Elder</h4>
+            <p>Math, physics, astronomy, quantum, computing</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 02 · Humanities</span>
+              <p class="art-caption">Calico, notched left ear</p>
+            </div>
+            <h4>Inky · Humanities Elder</h4>
+            <p>History, civics, geography, society</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 03 · Imagination</span>
+              <p class="art-caption">Black cat, amber eyes</p>
+            </div>
+            <h4>Shadow · Imagination Elder</h4>
+            <p>Playful nonsense &amp; wild creative sparks</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Shared Kid</span>
+              <p class="art-caption">Warm sweater &amp; satchel</p>
+            </div>
+            <h4>Milo · Shared Child</h4>
+            <p>Optional kid cast; swap for your own anytime</p>
+          </div>
+        </div>
+
+        <div class="upcoming-elders-line">
+          <span>Upcoming Elders: Lyric (Art) · Sunny (Health) · Moss (Nature) · Biscuit (Life · Kitten Elder)</span>
+          <a class="text-link" data-gh-link="skillsUpcoming" target="_blank" rel="noopener">Preview Details</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Toolbox: Skills Hub + Interactive Web Prompt Composer + Publish on GitHub -->
+    <section id="toolbox" class="band band-linen">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">Skills &amp; Prompt Composer</span>
+            <h2 class="section-title">Toolbox</h2>
+            <p class="section-desc">Chat with a Cat Elder Skill, compose a custom prompt right here, then publish finished stories on GitHub.</p>
+          </div>
+          <a class="text-link" data-gh-link="skillsReadme" target="_blank" rel="noopener">Skills Guide</a>
+        </div>
+
+        <!-- A. 3 Open Cat Elder Skills -->
+        <div class="skills-row" aria-label="Cat Elder Skills">
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 01 · Science</span>
+              <h3>Rumble · 呼噜</h3>
+              <p>Science Q&amp;A and playful discovery stories.</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="rumble">Open Skill</button>
+            </div>
+          </article>
+
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 02 · Humanities</span>
+              <h3>Inky · 阿墨</h3>
+              <p>History, geography, society Q&amp;A and human tales.</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="inky">Open Skill</button>
+            </div>
+          </article>
+
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 03 · Imagination</span>
+              <h3>Shadow · 影子</h3>
+              <p>Whimsical Q&amp;A, creative riffing, and dreamy fables.</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="shadow">Open Skill</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- B. Interactive Web Prompt Composer -->
+        <div class="composer-wrap">
+          <div class="composer-head">
+            <h3>Prompt Composer</h3>
+            <span class="composer-note">Gemini 4 Neon &amp; Midjourney --niji 8 recommended · Works with any AI or Skill</span>
+          </div>
+
+          <div class="mode-tabs" role="tablist" aria-label="Composer mode">
+            <button class="mode-tab active" type="button" data-composer-mode="story">Write Story</button>
+            <button class="mode-tab" type="button" data-composer-mode="review">Self-Check</button>
+            <button class="mode-tab" type="button" data-composer-mode="image">Illustration</button>
+            <button class="mode-tab" type="button" data-composer-mode="adapt">Translate / Video Script</button>
+          </div>
+
+          <form id="prompt-composer-form" class="composer-form"></form>
+
+          <div id="composer-output" class="composer-output" hidden>
+            <div class="composer-output-head">
+              <span id="composer-output-label">Prompt ready — paste into any Cat Elder Skill or AI model</span>
+              <button id="composer-copy-btn" class="action-pill" type="button">Copy Prompt</button>
+            </div>
+            <pre id="composer-result"></pre>
+          </div>
+        </div>
+
+        <!-- C. Publish on GitHub -->
+        <div class="publish-strip" aria-label="Publish on GitHub">
+          <div class="publish-col">
+            <h4>Publish Story / Edition</h4>
+            <p>Submit your finished story directly on GitHub.</p>
+            <a class="action-pill" data-gh-link="issueStory" target="_blank" rel="noopener">Publish</a>
+          </div>
+          <div class="publish-col">
+            <h4>Drop a Child's Question</h4>
+            <p>Share a great question for the community to write.</p>
+            <a class="action-pill" data-gh-link="issueQuestion" target="_blank" rel="noopener">Ask</a>
+          </div>
+          <div class="publish-col">
+            <h4>Full Docs &amp; Templates</h4>
+            <p>Browse prompt source files and submission steps.</p>
+            <a class="text-link" data-gh-link="contributing" target="_blank" rel="noopener">Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Collaborate -->
+    <section id="cooperation" class="band">
+      <div class="container">
+        <div class="coop-layout">
+          <div>
+            <span class="kicker">Collaborate</span>
+            <h2 class="section-title">License, Publishing &amp; Editors</h2>
+            <p class="section-desc" style="margin-bottom: 18px;">Open sharing, fair royalties, and ongoing editorial collaboration.</p>
+            <a class="text-link" data-gh-link="license" target="_blank" rel="noopener">Full Policy Details</a>
+          </div>
+
+          <ul class="coop-list">
+            <li>
+              <h3>Open License &amp; Curation</h3>
+              <p>Shared under <code>CC BY-SA 4.0</code>. Standout stories (including wander tales) are curated, polished, illustrated, and published.</p>
+            </li>
+            <li>
+              <h3>Attribution, Profit Sharing &amp; Project Fund</h3>
+              <p>Published editions credit authors and share net profits fairly; waived or unclaimed shares flow into the Project Fund.</p>
+            </li>
+            <li>
+              <h3>Third-Party Publishing &amp; Derivatives</h3>
+              <p>Permitted with attribution, sharing, and project credit—never under the official brand. Video and fiction adaptations welcome.</p>
+            </li>
+            <li>
+              <h3>Official Editors</h3>
+              <p>Asynchronous partners in editing, domain review, illustration, translation, and family beta-reading share official credits and editorial royalties.</p>
+              <div class="inline-links" style="margin-top: 10px;">
+                <a class="text-link" data-gh-link="recruit" target="_blank" rel="noopener">Editor Details</a>
+                <a class="text-link" data-gh-link="issueEditor" target="_blank" rel="noopener">Apply</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Grand Flat Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">Cat Dimension · 喵次元</p>
+          <p class="footer-slogan">See the World Through Cat Eyes — Through a cat's eyes, see the human world anew.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#bookshelf">Bookshelf</a>
+          <a href="#setting">Lore</a>
+          <a href="#toolbox">Toolbox</a>
+          <a href="#cooperation">Collaborate</a>
+          <a href="./index.html">中文</a>
+          <a data-gh-link="repo" target="_blank" rel="noopener">GitHub</a>
+          <a data-gh-link="license" target="_blank" rel="noopener">License</a>
+          <a data-gh-link="recruit" target="_blank" rel="noopener">Editors</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Cat Dimension Open-Source Book · CC BY-SA 4.0</span>
+        <span>Built for Every Language · Children &amp; Grown-Ups</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reader / Skill Modal -->
+  <div id="reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title">Title</h3>
+        <div class="modal-header-right">
+          <div id="modal-lang-switcher" style="display:flex; gap:8px;"></div>
+          <button id="modal-close" class="modal-close" type="button" aria-label="Close">&times;</button>
+        </div>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <span id="modal-meta"></span>
+        <div id="modal-footer-action"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

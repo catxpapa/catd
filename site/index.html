@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>喵次元 · Cat Dimension — 用猫眼看世界</title>
+  <meta name="description" content="喵次元（Cat Dimension）是一本借助 AI 协同创作的开源童话书。用猫的视角，重新看人类世界。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="setup-banner" class="setup-banner" hidden>
+    本地预览模式 · 在 <code>site/config.js</code> 中填入 GitHub 仓库与 Skill 链接后自动同步。
+  </div>
+
+  <!-- 页头与 Hero 融合 -->
+  <div class="masthead">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <span>喵次元</span>
+          <span class="brand-sub">Cat Dimension</span>
+        </a>
+
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#bookshelf">书架</a>
+          <a href="#setting">设定</a>
+          <a href="#toolbox">工具箱</a>
+          <a href="#cooperation">合作</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-switch" href="./en.html" title="Switch to English">EN</a>
+          <a data-gh-link="repo" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div>
+            <span class="kicker">用猫眼看世界</span>
+            <h1 class="hero-title">喵次元</h1>
+            <p class="hero-lead">
+              <strong>用猫的视角，重新看人类世界。</strong>
+              一本所有人都能借助 AI 续写的开源童话书——给孩子的睡前奇遇，或大人自己的思想点滴。
+            </p>
+            <div class="hero-actions">
+              <button id="hero-read-pilot" class="btn btn-amber" type="button">示范样章</button>
+              <a href="#toolbox" class="btn btn-dark">AI工具箱</a>
+            </div>
+          </div>
+
+          <figure class="hero-visual">
+            <img src="./img/cover.jpg" alt="喵次元封面插图：屋顶黑猫仰望星空中的猫眼宇宙" />
+          </figure>
+        </div>
+
+        <div class="manifesto" aria-label="核心特色">
+          <div>
+            <h3>猫眼视角，双层阅读</h3>
+            <p>孩子读懂童话对话，大人收获文末的提问与留白。</p>
+          </div>
+          <div>
+            <h3>主角自由，轻松续写</h3>
+            <p>直接写自家小猫和孩子，五拍节奏轻松成篇。</p>
+          </div>
+          <div>
+            <h3>不限语言，合作出版</h3>
+            <p>任意语言皆可创作，精选篇章出版共享收益。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <!-- 1. 书架 -->
+    <section id="bookshelf" class="band band-linen">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">Bookshelf</span>
+            <h2 class="section-title">书架</h2>
+          </div>
+          <a class="text-link" data-gh-link="chapters" target="_blank" rel="noopener">全部章节详情</a>
+        </div>
+
+        <div class="shelf-columns">
+          <div>
+            <div class="shelf-heading">
+              <h3>标准篇章</h3>
+              <span>主线与样章</span>
+            </div>
+            <ul id="mainline-list" class="story-list"></ul>
+          </div>
+
+          <div>
+            <div class="shelf-heading">
+              <h3>漫游支线</h3>
+              <span>社区选题与投稿</span>
+            </div>
+            <ul id="wander-list" class="story-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 设定 -->
+    <section id="setting" class="band">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">World &amp; Cat Elders</span>
+            <h2 class="section-title">设定与猫长老</h2>
+          </div>
+          <a class="text-link" href="#toolbox">前往 Skill 与工具箱</a>
+        </div>
+
+        <div class="setting-brief">
+          <p>
+            喵次元藏在日常缝隙里，用自家宠物与孩子即可自由开篇。传说中还有七位专精不同领域的<strong>「猫长老」</strong>（无关年龄的荣誉称号，甚至包含幼猫）——平时隐于众猫口耳相传的故事里，也可直接化身 AI Skill 为孩子答疑或走入篇章。
+          </p>
+          <div class="inline-links">
+            <a class="text-link" data-gh-link="worldview" target="_blank" rel="noopener">世界观详情</a>
+            <a class="text-link" data-gh-link="characters" target="_blank" rel="noopener">角色设定详情</a>
+            <a class="text-link" data-gh-link="styleGuide" target="_blank" rel="noopener">文风规范详情</a>
+          </div>
+        </div>
+
+        <!-- 共享场景插图占位 -->
+        <div class="art-placeholder art-wide" role="img" aria-label="共享场景插图占位">
+          <span class="art-tag">Shared Landmarks</span>
+          <p class="art-caption">慢钟屋顶 · 纸箱图书馆 · 午后窗台（场景图位）</p>
+        </div>
+
+        <!-- 首批公开三位猫长老 + 公用小朋友 -->
+        <div class="cast-strip">
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 01 · 科学</span>
+              <p class="art-caption">无镜片圆眼镜橘猫</p>
+            </div>
+            <h4>科学长老 · 呼噜</h4>
+            <p>数理化、天文、量子、计算机</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 02 · 人文</span>
+              <p class="art-caption">左耳小缺口三花猫</p>
+            </div>
+            <h4>人文长老 · 阿墨</h4>
+            <p>历史、政治、地理、社会</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Elder 03 · 幻想</span>
+              <p class="art-caption">深蓝布带琥珀眼黑猫</p>
+            </div>
+            <h4>幻想长老 · 影子</h4>
+            <p>唯一天马行空陪孩子瞎扯的脑洞长老</p>
+          </div>
+          <div class="cast-item">
+            <div class="art-placeholder art-portrait">
+              <span class="art-tag">Shared Kid</span>
+              <p class="art-caption">暖色毛衣与帆布包</p>
+            </div>
+            <h4>小满 · Milo</h4>
+            <p>公用小朋友，可随时换为自家孩子</p>
+          </div>
+        </div>
+
+        <div class="upcoming-elders-line">
+          <span>后续陆续公开：艺术长老·小调 · 健康长老·暖暖 · 自然长老·青苔 · 生活长老·团子（幼猫）</span>
+          <a class="text-link" data-gh-link="skillsUpcoming" target="_blank" rel="noopener">查看预告详情</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 工具箱：猫长老 Skill 集合 + 在线提示词合成表单 + GitHub 发表 -->
+    <section id="toolbox" class="band band-linen">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="kicker">Skills &amp; Prompt Composer</span>
+            <h2 class="section-title">工具箱</h2>
+            <p class="section-desc">直接唤醒猫长老 Skill，或用表单一键合成提示词，创作完成后再去 GitHub 发表。</p>
+          </div>
+          <a class="text-link" data-gh-link="skillsReadme" target="_blank" rel="noopener">Skill 部署详情</a>
+        </div>
+
+        <!-- A. 首批公开的三个猫长老 Skill -->
+        <div class="skills-row" aria-label="猫长老 Skill">
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 01 · 科学</span>
+              <h3>呼噜 · Rumble</h3>
+              <p>数理化、天文、量子、计算机问答与科学童话共创。</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="rumble">使用 Skill</button>
+            </div>
+          </article>
+
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 02 · 人文</span>
+              <h3>阿墨 · Inky</h3>
+              <p>历史、政治、地理、社会问答与人文故事共创。</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="inky">使用 Skill</button>
+            </div>
+          </article>
+
+          <article class="skill-item">
+            <div>
+              <span class="skill-domain">Skill 03 · 幻想</span>
+              <h3>影子 · Shadow</h3>
+              <p>天马行空陪孩子瞎扯、激发创意与哲思童话共创。</p>
+            </div>
+            <div class="skill-actions">
+              <button class="action-pill" type="button" data-open-skill="shadow">使用 Skill</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- B. 在线提示词合成表单（不再直接裸露 Markdown） -->
+        <div class="composer-wrap">
+          <div class="composer-head">
+            <h3>提示词生成器</h3>
+            <span class="composer-note">推荐 Gemini 4 Neon / Midjourney --niji 8，兼容任意模型或 Skill</span>
+          </div>
+
+          <div class="mode-tabs" role="tablist" aria-label="生成类型">
+            <button class="mode-tab active" type="button" data-composer-mode="story">写故事</button>
+            <button class="mode-tab" type="button" data-composer-mode="review">草稿自检</button>
+            <button class="mode-tab" type="button" data-composer-mode="image">绘本插图</button>
+            <button class="mode-tab" type="button" data-composer-mode="adapt">翻译 / 短片脚本</button>
+          </div>
+
+          <form id="prompt-composer-form" class="composer-form">
+            <!-- JS 按所选模式动态渲染简洁表单项 -->
+          </form>
+
+          <div id="composer-output" class="composer-output" hidden>
+            <div class="composer-output-head">
+              <span id="composer-output-label">已合成完整提示词，可直接发给猫长老 Skill 或任意 AI 模型</span>
+              <button id="composer-copy-btn" class="action-pill" type="button">一键复制</button>
+            </div>
+            <pre id="composer-result"></pre>
+          </div>
+        </div>
+
+        <!-- C. 创作完成后去 GitHub 发表 -->
+        <div class="publish-strip" aria-label="前往 GitHub 发表">
+          <div class="publish-col">
+            <h4>发表故事 / 译本</h4>
+            <p>写好后直接通过 GitHub 表单提交入库。</p>
+            <a class="action-pill" data-gh-link="issueStory" target="_blank" rel="noopener">去发表</a>
+          </div>
+          <div class="publish-col">
+            <h4>丢一个孩子的问题</h4>
+            <p>留下奇思妙想，邀请社区来写成故事。</p>
+            <a class="action-pill" data-gh-link="issueQuestion" target="_blank" rel="noopener">提问题</a>
+          </div>
+          <div class="publish-col">
+            <h4>完整文档与模板</h4>
+            <p>查看底层提示库、多语言目录与投稿规范。</p>
+            <a class="text-link" data-gh-link="contributing" target="_blank" rel="noopener">查看详情</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 合作 -->
+    <section id="cooperation" class="band">
+      <div class="container">
+        <div class="coop-layout">
+          <div>
+            <span class="kicker">Cooperation</span>
+            <h2 class="section-title">版权、出版与合作</h2>
+            <p class="section-desc" style="margin-bottom: 18px;">开放共享、透明分成，长期欢迎编辑合作。</p>
+            <a class="text-link" data-gh-link="license" target="_blank" rel="noopener">完整条款详情</a>
+          </div>
+
+          <ul class="coop-list">
+            <li>
+              <h3>开放共享与精选出版</h3>
+              <p>作品按 <code>CC BY-SA 4.0</code> 开放共享。官方会精选优秀篇章（含支线）润色配图，出版电子书或纸质书。</p>
+            </li>
+            <li>
+              <h3>署名、分成与项目基金</h3>
+              <p>出版物完整保留作者署名并合理分享净利润；放弃或失联份额经公示后转入项目基金，用于社区与公益赠书。</p>
+            </li>
+            <li>
+              <h3>第三方出版与二创</h3>
+              <p>尊重署名与分成即可出版，但不得以官方名义出版且须附本项目介绍；欢迎短视频与网文二创并标注来源。</p>
+            </li>
+            <li>
+              <h3>官方编辑合作</h3>
+              <p>欢迎文字润色、科普把关、视觉审美、多语言翻译与亲子试读伙伴异步合作，共享官方署名与编辑分成。</p>
+              <div class="inline-links" style="margin-top: 10px;">
+                <a class="text-link" data-gh-link="recruit" target="_blank" rel="noopener">招募详情</a>
+                <a class="text-link" data-gh-link="issueEditor" target="_blank" rel="noopener">报名合作</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 现代平面页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">喵次元 · Cat Dimension</p>
+          <p class="footer-slogan">用猫眼看世界 — 用猫的视角，重新看人类世界。</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#bookshelf">书架</a>
+          <a href="#setting">设定</a>
+          <a href="#toolbox">工具箱</a>
+          <a href="#cooperation">合作</a>
+          <a href="./en.html">English</a>
+          <a data-gh-link="repo" target="_blank" rel="noopener">GitHub</a>
+          <a data-gh-link="license" target="_blank" rel="noopener">版权详情</a>
+          <a data-gh-link="recruit" target="_blank" rel="noopener">编辑合作</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>喵次元开源童话书 · CC BY-SA 4.0</span>
+        <span>Open-Source Fairy-Tale Book · Built for Every Language</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 在线阅读 / Skill 弹窗 -->
+  <div id="reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title">标题</h3>
+        <div class="modal-header-right">
+          <div id="modal-lang-switcher" style="display:flex; gap:8px;"></div>
+          <button id="modal-close" class="modal-close" type="button" aria-label="关闭">&times;</button>
+        </div>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <span id="modal-meta"></span>
+        <div id="modal-footer-action"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
