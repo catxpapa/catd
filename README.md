@@ -47,8 +47,8 @@
 │   └── en/                      # English Prompt Library（story-writer / illustrator / translate-and-adapt）
 ├── chapters/                    # 多语言故事正文区（以中文为主、英文并列）
 │   ├── README.md                # 多语言目录与 story_id 对应规范
-│   ├── zh/                      # 中文篇章（含 _template.md 与 00-pilot-example.md）
-│   └── en/                      # 英文篇章（含 _template.md 与 00-pilot-example.md）
+│   ├── zh/                      # 中文篇章（含 _template.md 与已发布正文）
+│   └── en/                      # 英文篇章（含 _template.md 与已发布正文）
 └── site/                        # 官方网站静态页面（中英双语，零构建直连 GitHub）
     ├── index.html               # 中文官网主页
     ├── en.html                  # English Official Homepage

@@ -60,5 +60,5 @@
 
 ## 小贴士：二创与多语言投稿
 
-- **提交翻译版本**：按 `chapters/<语言代码>/<原文件名>.md`（例如 `chapters/en/00-pilot-example.md`）保存并提交 PR / Issue，即可与原作自动关联。
+- **提交翻译版本**：按 `chapters/<语言代码>/<原文件名>.md`（例如 `chapters/en/01-sun-warmed-brick.md`）保存并提交 PR / Issue，即可与原作自动关联。
 - **发布短片 / 视频二创**：非常欢迎发布到任意视频平台，请在简介或片尾标注原作者署名与《喵次元（Cat Dimension）》项目来源（详见 [版权与二创规范](../LICENSE-AND-PUBLISHING.md)）。

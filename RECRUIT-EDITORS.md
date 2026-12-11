@@ -66,7 +66,7 @@
 **报名时可以简单聊聊这 3 件事（无需正式简历）**：
 1. 你最想担任哪类编辑角色？（可多选）
 2. 分享一本你很喜欢的童话/绘本，或一句你曾被孩子/小猫打动过的瞬间。
-3. （可选）挑一篇现有样章（如 [示范样章：被晒热的那块砖](chapters/zh/00-pilot-example.md)），写 2~3 条你作为编辑会给出的亮点点评或微调建议。
+3. （可选）挑一篇现有章节（如 [`chapters/zh/01-sun-warmed-brick.md`](chapters/zh/01-sun-warmed-brick.md) 或 [`chapters/zh/02-apple-in-the-dark.md`](chapters/zh/02-apple-in-the-dark.md)），写 2~3 条你作为编辑会给出的亮点点评或微调建议。
 
 ---
 

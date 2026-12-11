@@ -19,11 +19,12 @@ whimsical children's storybook illustration, hand-painted watercolor and soft co
 ## 2. Shared Character Visual Anchors (Optional)
 
 > **One-line use**: Describing your own pet cat? Just describe their real coat and quirks! Using a shared preset character? Reuse these visual tokens to keep them recognizable across chapters.
+> **Text vs. Illustration Note**: Human-like attire or props (such as round brass glasses or storybook outfits) are completely welcome in **illustrations**, while naturally omitted in story prose (or mapped to real pet appearance). Everyday pet accessories such as collars or pet scarves can appear naturally in both text and illustrations.
 
 - **Rumble (Science Cream Tabby)**:
   `a fluffy cream-orange tabby cat with a tiny white brush-like tail tip, wearing oversized round brass glasses slipping down its nose (no lenses), curious bright eyes`
 - **Shadow (Philosophy Black Cat)**:
-  `a sleek long-haired black cat with luminous amber-gold eyes and a slightly faded deep-blue ribbon loosely tied around its neck, serene and thoughtful posture`
+  `a sleek long-haired black cat with luminous amber-gold eyes and a slightly faded deep-blue cloth collar (or loose ribbon) around its neck, serene and thoughtful posture`
 - **Inky (Humanities Calico Cat)**:
   `a gentle calico cat with white, warm orange, and ink-black patches, a tiny notch on its left ear, sitting beside a vintage brass button or dried ginkgo leaf`
 - **Milo (Shared Child · Age 8)**:

@@ -15,5 +15,5 @@ labels: ["editor-application"]
 （分享一本你喜欢的童话/绘本，或你被孩子/小猫打动过的一瞬间）
 
 
-### 3. （可选）对示范样章的小点评
-（挑 `chapters/zh/00-pilot-example.md` 或 `chapters/en/00-pilot-example.md` 写 2~3 条你作为编辑会给出的亮点点评或微调建议）
+### 3. （可选）对现有章节的小点评
+（任挑 `chapters/zh/` 或 `chapters/en/` 中的一篇现有章节，写 2~3 条你作为编辑会给出的亮点点评或微调建议）

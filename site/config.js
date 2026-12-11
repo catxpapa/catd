@@ -11,8 +11,8 @@ window.CAT_DIMENSION_CONFIG = {
   taglineEn: "See the World Through Cat Eyes",
 
   github: {
-    owner: "YOUR_GITHUB_USERNAME",
-    repo: "cat-dimension",
+    owner: "catxpapa",
+    repo: "catd",
     branch: "main",
   },
 

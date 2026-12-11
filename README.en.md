@@ -21,7 +21,7 @@ Here, talking cats meet curious children and explore humanities, science, philos
 
 ## Quick Start
 
-1. Browse the pilot chapter in English ([`chapters/en/00-pilot-example.md`](chapters/en/00-pilot-example.md)) or Chinese ([`chapters/zh/00-pilot-example.md`](chapters/zh/00-pilot-example.md)).
+1. Read the published chapters in English ([`chapters/en/`](chapters/en/)) or Chinese ([`chapters/zh/`](chapters/zh/)).
 2. Open the English AI Toolbox prompts ([`prompts/en/story-writer.md`](prompts/en/story-writer.md), [`prompts/en/illustrator.md`](prompts/en/illustrator.md), [`prompts/en/translate-and-adapt.md`](prompts/en/translate-and-adapt.md)). Founding workflow recommends **Gemini 4 Neon** for writing and **Midjourney `--niji 8`** for illustrations—any AI model or human-only workflow is welcome.
 3. Copy [`chapters/en/_template.md`](chapters/en/_template.md) and submit via Pull Request or GitHub Issues.
 

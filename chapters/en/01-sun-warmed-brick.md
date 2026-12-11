@@ -1,12 +1,12 @@
 ---
-story_id: "00-sun-warmed-brick"
+story_id: "sun-warmed-brick"
 lang: "en"
 source_lang: "zh"
-title: "Pilot Chapter: The Sun-Warmed Brick"
+title: "Chapter 1: The Sun-Warmed Brick"
 subtitle: "Do cats really think daydreaming is a waste of time?"
-author: "Cat Dimension Founding Sample"
-translator: "Cat Dimension Editorial Sample"
-ai_collaboration: "Human-AI Co-creation Sample"
+author: "Cat Dimension"
+translator: "Cat Dimension Editorial"
+ai_collaboration: "Human-AI Co-creation"
 ai_models:
   text: "Gemini 4 Neon"
   image: "Midjourney --niji 8 (Prompt Sample)"
@@ -34,7 +34,7 @@ Milo hadn't really been doing nothing. He was watching an ant haul a biscuit cru
 
 Just then, a patch of darkness slipped soundlessly off the garden wall, landing light as fallen dusk.
 
-It was a sleek black cat with eyes like amber drops and a faded deep-blue ribbon tied loosely around its neck. Ignoring Milo's backpack and crumpled paper, the cat stepped onto a red brick glowing in the low sun, turned in two unhurried circles, and curled itself into a furry comma.
+It was a sleek black cat with eyes like amber drops and a faded deep-blue cloth collar resting loosely around its neck. Ignoring Milo's backpack and crumpled paper, the cat stepped onto a red brick glowing in the low sun, turned in two unhurried circles, and curled itself into a furry comma.
 
 "What are you doing?" Milo whispered.
 

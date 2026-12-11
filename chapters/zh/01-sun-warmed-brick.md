@@ -1,12 +1,12 @@
 ---
-story_id: "00-sun-warmed-brick"
+story_id: "sun-warmed-brick"
 lang: "zh"
 source_lang: "zh"
-title: "示范样章：被晒热的那块砖"
+title: "第一章：被晒热的那块砖"
 subtitle: "猫真的觉得“发呆”是在浪费时间吗？"
-author: "喵次元创始模板示例"
+author: "喵次元"
 translator: ""
-ai_collaboration: "人机共创示范"
+ai_collaboration: "人机共创"
 ai_models:
   text: "Gemini 4 Neon"
   image: "Midjourney --niji 8（提示词示例）"
@@ -34,7 +34,7 @@ royalty_preference: "捐赠至项目基金"
 
 就在这时，一团黑色的影子无声地从墙头滑了下来，轻巧得像一片落地的夜色。
 
-那是一只毛发乌亮、眼睛像两颗琥珀糖的黑猫，脖子上松松地系着一条褪了色的深蓝细布带。它没有理会小满的书包，也没有理会那张画纸，只是径直走到石阶旁一块被夕阳晒得发亮的红砖上，慢吞吞地转了两圈，把自己盘成了一只毛茸茸的逗号。
+那是一只毛发乌亮、眼睛像两颗琥珀糖的黑猫，脖子上松松地戴着一条褪了色的深蓝细布项圈。它没有理会小满的书包，也没有理会那张画纸，只是径直走到石阶旁一块被夕阳晒得发亮的红砖上，慢吞吞地转了两圈，把自己盘成了一只毛茸茸的逗号。
 
 “你在干嘛呀？”小满小声问。
 
@@ -71,9 +71,9 @@ royalty_preference: "捐赠至项目基金"
 “当你蹲在这里，看着一只蚂蚁走了整整三分钟，心里觉得‘哇，它力气好大呀’，那三分钟就变成了一块晒热的砖。它暖暖地留在你心里了，怎么能算丢掉呢？”
 
 <!-- 插图槽位
-- **建议画面**：黄昏老院子低矮的石阶，低机位平视视角。穿着宽松毛衣的8岁小孩蹲在地上，手掌轻轻贴在一块泛着金色夕阳余温的红砖上；身旁盘着一只系着褪色深蓝细布带的黑猫，琥珀色的眼睛温柔看着石阶缝里的一只小蚂蚁。
+- **建议画面**：黄昏老院子低矮的石阶，低机位平视视角。穿着宽松毛衣的8岁小孩蹲在地上，手掌轻轻贴在一块泛着金色夕阳余温的红砖上；身旁盘着一只戴着褪色深蓝细布项圈的黑猫，琥珀色的眼睛温柔看着石阶缝里的一只小蚂蚁。
 - **绘图模型**：Midjourney --niji 8
-- **英文绘图提示词**：Low-angle eye-level view in a quiet sunlit courtyard at late afternoon, an 8-year-old child in an oversized warm knit sweater crouching to gently touch a sun-warmed red brick, beside a sleek long-haired black cat with luminous amber-gold eyes and a faded deep-blue neck ribbon watching a tiny ant together. Golden hour warm light with soft indigo shadows, whimsical children's storybook illustration, hand-painted watercolor and soft colored pencil texture on warm cream cotton paper, poetic and cozy atmosphere, delicate brushwork, no text, no watermark --ar 16:9 --niji 8
+- **英文绘图提示词**：Low-angle eye-level view in a quiet sunlit courtyard at late afternoon, an 8-year-old child in an oversized warm knit sweater crouching to gently touch a sun-warmed red brick, beside a sleek long-haired black cat with luminous amber-gold eyes and a faded deep-blue cloth collar watching a tiny ant together. Golden hour warm light with soft indigo shadows, whimsical children's storybook illustration, hand-painted watercolor and soft colored pencil texture on warm cream cotton paper, poetic and cozy atmosphere, delicate brushwork, no text, no watermark --ar 16:9 --niji 8
 -->
 
 小满怔了一下。他低头再看那只蚂蚁——它刚刚绕过一粒小石子，正一摇一晃地往砖缝里钻。

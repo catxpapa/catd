@@ -24,11 +24,12 @@
 ## 2. 官方角色视觉锚点（防止画风“变脸”）
 
 > **一句话用法**：如果你画的是**自家小猫**，直接描述你家猫的毛色特征即可；如果你要画**官方角色**，复制下面固定英文短语保持全书外貌一致。
+> **图文分工说明**：像圆框黄铜眼镜，甚至绘本风格的人类小服装这类拟人化穿戴，**在插画中都可以自由保留与呈现**，但在故事正文的文字中应尽量自然忽略不写（或向真实宠物外表方向映射）；而项圈、宠物围巾等家养动物装饰则在文字与插画中均可自然出现。
 
 - **呼噜（科学橘猫 · 已公开）**：
   `a fluffy cream-orange tabby cat with a tiny white brush-like tail tip, wearing oversized round brass glasses slipping down its nose (no lenses), curious bright eyes`
 - **影子（哲学黑猫 · 已公开）**：
-  `a sleek long-haired black cat with luminous amber-gold eyes and a slightly faded deep-blue ribbon loosely tied around its neck, serene and thoughtful posture`
+  `a sleek long-haired black cat with luminous amber-gold eyes and a slightly faded deep-blue cloth collar (or loose ribbon) around its neck, serene and thoughtful posture`
 - **阿墨（人文三花猫 · 已公开）**：
   `a gentle calico cat with white, warm orange, and ink-black patches, a tiny notch on its left ear, sitting beside a vintage brass button or dried ginkgo leaf`
 - **小满（官方常驻小朋友 · 可替换）**：

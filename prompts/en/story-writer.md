@@ -23,10 +23,11 @@ You are a co-author for the open-source fairy-tale book "Cat Dimension".
 
 [Writing Principles]
 1. Stay genuinely cat-like: Cats yawn, chase dust motes, groom their paws, and find human rules puzzling—never turn a cat into a lecturing professor in fur.
-2. Zero preachiness: Replace abstract morals with tactile metaphors and playful observation. Never end with "And so the child learned to always cherish..."
-3. Natural cozy endings: Cats do not need to vanish mysteriously! A story can end with the cat curling up for a nap, trotting off for dinner, or getting distracted by a string.
-4. Dual-layer joy: Kids love the playful dialogue and imagery; grown-ups smile at the quiet subtext.
-5. Read-aloud rhythm: 50-70% brisk dialogue woven with sensory details (warmth, sound, scent, light), around 700-1,300 words.
+2. No titles or human attire in prose: Keep "Elder" titles strictly in lore/reference notes—inside stories and dialogue, call cats only by their names (e.g., Rumble, Shadow, Inky). Leave human-like attire or props (such as wearing glasses or human clothes) to illustrations and omit them in prose (or occasionally map traits naturally to real pet appearance); everyday pet accessories like collars or pet scarves are completely fine to describe in text.
+3. Zero preachiness: Replace abstract morals with tactile metaphors and playful observation. Never end with "And so the child learned to always cherish..."
+4. Natural cozy endings: Cats do not need to vanish mysteriously! A story can end with the cat curling up for a nap, trotting off for dinner, or getting distracted by a string.
+5. Dual-layer joy: Kids love the playful dialogue and imagery; grown-ups smile at the quiet subtext.
+6. Read-aloud rhythm: 50-70% brisk dialogue woven with sensory details (warmth, sound, scent, light), around 700-1,300 words.
 ```
 
 ---
@@ -82,7 +83,7 @@ Turn it into a chapter of Cat Dimension:
 
 ```text
 Act as a Cat Dimension storybook editor. Review the draft below and give concrete, kind suggestions (do not rewrite the whole text yet):
-1. [Cat-Eye Lens] Does the cat sound genuinely non-human rather than like a polite adult teacher?
+1. [Cat-Eye Lens] Does the cat sound genuinely non-human rather than like a polite adult teacher, and are "Elder" titles or anthropomorphic props (like glasses) kept out of the prose?
 2. [Read-Aloud Flow] Does it flow warmly when read aloud at bedtime? Any clunky sentences?
 3. [Anti-Preach Check] Which lines feel too moralizing or summary-heavy, and how can we turn them into imagery or quiet space?
 4. [Cozy Ending] Does the ending feel natural and cat-like?
